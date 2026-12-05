@@ -1,0 +1,2 @@
+# runeguard
+RUNEGUARD privacy policy
